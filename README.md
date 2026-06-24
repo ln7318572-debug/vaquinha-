@@ -86,7 +86,19 @@ button:hover{background:#218838}
 <img src="52cc6c7aa309a72c168a2e13c1f7357f.jpg" alt="Foto do cachorro">
 
 <div class="content">
-<p>Meu cachorro está lutando contra o câncer e precisa de tratamento urgente. Qualquer ajuda é muito bem-vinda.</p>
+<p>Meu cachorro está lutando contra o câncer e precisa de tratamento urgente. Qualquer ajuda é muito bem-vinda.💙 Sua ajuda pode transformar uma vida!
+
+Hoje venho pedir a sua ajuda para uma causa muito importante. Estamos realizando uma vaquinha para arrecadar recursos e qualquer valor faz a diferença.
+
+Mesmo uma doação de R$ 5,00 ou R$ 10,00 já nos aproxima do nosso objetivo. Se muitas pessoas contribuírem com um pouquinho, conseguiremos chegar muito mais longe.
+
+Se neste momento você não puder doar, tudo bem! Compartilhar esta vaquinha com amigos, familiares e nas redes sociais também é uma forma enorme de ajudar.
+
+Cada gesto de solidariedade nos dá esperança e mostra que ainda existem pessoas dispostas a fazer o bem. Sua contribuição, independentemente do valor, será recebida com muita gratidão e fará toda a diferença.
+
+🙏 Doe, compartilhe e ajude essa causa a alcançar mais pessoas.
+
+Muito obrigado pelo seu apoio e pela sua generosidade! ❤️</p>
 
 <div class="meta">
 <span>Meta: R$ 2.500,00</span>
